@@ -3,438 +3,528 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ivan Wagner · Dados e Software</title>
-  <meta name="description" content="Ivan Wagner: professor de Ciência de Dados e desenvolvedor C#/.NET e Python. Projetos de dados, projetos de software, experiência e formação.">
-  <meta property="og:title" content="Ivan Wagner · Dados e Software">
-  <meta property="og:description" content="Projetos de ciência de dados com resultado em R$ e projetos de software em C#/.NET e Python.">
+  <title>Ivan Wagner · Cientista de Dados e Desenvolvedor C# / Python</title>
+  <meta name="description" content="Portfólio de Ivan Wagner: cientista de dados, professor de Ciência de Dados e desenvolvedor C#/.NET e Python. Projetos de dados e de software, formação, experiência e cursos.">
+  <meta property="og:title" content="Ivan Wagner · Ciência de Dados e Desenvolvimento">
+  <meta property="og:description" content="Projetos de ciência de dados com impacto em R$ e projetos de software em C#/.NET e Python.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#f4efe6">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f5c6b'/%3E%3Ccircle cx='46' cy='18' r='6' fill='%23e3b07a'/%3E%3Ctext x='10' y='50' font-family='Arial,sans-serif' font-weight='700' font-size='30' fill='%23f4efe6'%3Eiw%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213d'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='34' fill='%23f6f3ec'%3EIW%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-  <header class="bar">
-    <div class="bar-in">
-      <a href="#inicio" class="logo" aria-label="Início">ivan<span>.</span>w</a>
-      <nav aria-label="Seções">
-        <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i></i><i></i></button>
-        <ul id="menu" class="menu">
-          <li><a href="#dados"><b>01</b> Dados</a></li>
-          <li><a href="#software"><b>02</b> Software</a></li>
-          <li><a href="#trajetoria"><b>03</b> Trajetória</a></li>
-          <li><a href="#formacao"><b>04</b> Formação</a></li>
-          <li><a href="#contato" class="menu-cta">Contato</a></li>
-        </ul>
-      </nav>
-    </div>
+  <header class="topbar" id="topo">
+    <nav class="nav wrap" aria-label="Seções">
+      <a href="#inicio" class="brand" aria-label="Início">IW<span>.</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+      <ul id="menu" class="menu">
+        <li><a href="#dados">Projetos de Dados</a></li>
+        <li><a href="#dev">Projetos de Desenvolvimento</a></li>
+        <li><a href="#experiencia">Experiência</a></li>
+        <li><a href="#formacao">Formação</a></li>
+        <li><a href="#cursos">Cursos</a></li>
+        <li><a href="#contato" class="menu-cta">Contato</a></li>
+      </ul>
+    </nav>
+    <div class="progress" aria-hidden="true"></div>
   </header>
 
   <main id="conteudo">
     <!-- ============ HERO ============ -->
-    <section class="hero" id="inicio">
-      <div class="shell">
-        <p class="status"><span class="pulse" aria-hidden="true"></span>Aberto a vagas e projetos · Mato Grosso do Sul, Brasil</p>
-        <h1 class="name">Ivan<br>Wagner<span class="name-dot">.</span></h1>
-        <div class="hero-grid">
-          <p class="intro">Dou aula de Ciência de Dados, escrevo C# e Python, e gosto de projeto que termina com um número que alguém da diretoria entende. Mais de 15 anos em TI, da manutenção de máquinas ao modelo em produção.</p>
-          <ul class="roles" aria-label="Áreas">
-            <li><span class="sw sw-data"></span>Ciência de Dados</li>
-            <li><span class="sw sw-dev"></span>Desenvolvimento C# / Python</li>
-            <li><span class="sw sw-ink"></span>Engenharia de IA</li>
+    <section class="hero wrap" id="inicio">
+      <div class="hero-text">
+        <p class="eyebrow">Engenheiro de IA · Cientista de Dados · Analista Desenvolvedor</p>
+        <h1>Ivan Wagner</h1>
+        <p class="lead">Transformo dados em decisões com impacto medido em R$, e construo o software que coloca essas decisões em produção. Base sólida em <strong>Python</strong> e <strong>C#/.NET</strong>, e ensino Ciência de Dados para quem quer chegar ao mercado.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#dados">Ver projetos de dados</a>
+          <a class="btn btn-ghost" href="#dev">Ver projetos de software</a>
+        </div>
+        <ul class="social">
+          <li><a href="https://www.linkedin.com/in/ivan-wagner-ostorari-filho-11977134/" target="_blank" rel="noopener" data-linkedin>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5c0-1.2-.02-2.73-1.66-2.73-1.66 0-1.92 1.3-1.92 2.64V21h-4z"/></svg>LinkedIn</a></li>
+          <li><a href="https://github.com/ivanostorari" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a></li>
+        </ul>
+      </div>
+      <aside class="hero-card" aria-label="Resumo rápido">
+        <div class="stat"><span class="stat-n" data-count="6">6</span><span class="stat-l">projetos de dados<br>documentados</span></div>
+        <div class="stat"><span class="stat-n" data-count="100" data-suffix="+">100+</span><span class="stat-l">repositórios<br>no GitHub</span></div>
+        <div class="stat"><span class="stat-n" data-count="16">16</span><span class="stat-l">graduações e<br>especializações</span></div>
+        <div class="split-legend">
+          <span class="tag tag-data">Dados</span>
+          <span class="tag tag-dev">Desenvolvimento</span>
+          <p>As duas frentes aparecem separadas abaixo, cada uma com sua cor.</p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ============ SOBRE / STACK ============ -->
+    <section class="wrap about reveal" aria-labelledby="sobre-t">
+      <h2 id="sobre-t" class="sr-only">Sobre</h2>
+      <div class="about-grid">
+        <p class="about-text">Bacharel em Ciência da Computação pela Estácio, cursando Engenharia de Software, com mais quatro graduações e onze especializações. Sou <strong>professor de Ciência de Dados</strong> no ensino técnico, fui <strong>desenvolvedor C#/.NET e Angular</strong> na Agetec e trago mais de 15 anos de vivência em TI. Meu diferencial é juntar as duas pontas: modelos com validação honesta (sem <em>data leakage</em>) e resultado traduzido em dinheiro, e engenharia de software para levar isso a produção.</p>
+        <div class="stack">
+          <div class="stack-col">
+            <h3><span class="dot dot-data"></span>Dados</h3>
+            <ul class="chips">
+              <li>Python</li><li>Pandas</li><li>scikit-learn</li><li>LightGBM</li><li>XGBoost</li><li>Statsmodels</li><li>SQL</li><li>DuckDB</li><li>Databricks</li><li>MLflow</li><li>Optuna</li><li>Inferência causal</li><li>Power BI</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <h3><span class="dot dot-dev"></span>Desenvolvimento</h3>
+            <ul class="chips">
+              <li>C#</li><li>.NET</li><li>ASP.NET Core</li><li>Web API</li><li>MVC</li><li>xUnit / MSTest</li><li>FastAPI</li><li>TypeScript</li><li>Angular</li><li>Git / GitHub Actions</li><li>Azure</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJETOS DE DADOS ============ -->
+    <section class="block block-data" id="dados" aria-labelledby="dados-t">
+      <div class="wrap">
+        <header class="block-head reveal">
+          <span class="tag tag-data">Ciência e Engenharia de Dados</span>
+          <h2 id="dados-t">Projetos de Dados</h2>
+          <p>Cada projeto parte de uma pergunta de negócio, usa validação que imita produção e termina com o resultado em R$ e uma recomendação para quem decide.</p>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filtrar projetos de dados" data-filter-group="dados">
+          <button class="filter is-on" data-filter="all">Todos</button>
+          <button class="filter" data-filter="ml">Machine Learning</button>
+          <button class="filter" data-filter="causal">Inferência causal</button>
+          <button class="filter" data-filter="eng">Engenharia de dados</button>
+        </div>
+
+        <div class="grid" data-grid="dados">
+
+          <article class="card reveal" data-cat="ml">
+            <figure class="card-fig"><img src="assets/img/demanda.png" alt="Vendas totais com média móvel, média por dia da semana e efeito da promoção" loading="lazy"></figure>
+            <div class="card-body">
+              <p class="card-kicker">Previsão de séries temporais</p>
+              <h3>Previsão de demanda no varejo</h3>
+              <p>Quantas unidades cada loja vai vender nos próximos 28 dias, para o time de abastecimento fazer os pedidos.</p>
+              <p class="result"><strong>WAPE 31,6% → 20,3%</strong> contra o baseline. Custo de estoque de <strong>R$ 114 mil → R$ 47 mil</strong> em 28 dias.</p>
+              <ul class="chips chips-sm"><li>Python</li><li>LightGBM</li><li>Backtesting</li><li>Previsão quantílica</li></ul>
+              <button class="more" data-open>Ver estudo de caso</button>
+            </div>
+            <div class="card-detail" hidden>
+              <h3>Previsão de demanda no varejo</h3>
+              <p><strong>Pergunta de negócio:</strong> quantas unidades de cada produto cada loja vai vender nos próximos 28 dias? A decisão apoiada é o pedido semanal de reposição, com custo assimétrico: faltar produto custa margem e cliente, sobrar custa capital parado.</p>
+              <p><strong>Dados:</strong> painel loja × produto × dia com preço, promoção e feriados, na mesma estrutura do M5 (Walmart) e do Rossmann.</p>
+              <ol>
+                <li>EDA focada na decisão: sazonalidade semanal e anual, efeito de promoção, curva ABC.</li>
+                <li>Features de defasagem e janelas móveis sem <em>leakage</em>.</li>
+                <li>Backtesting em janelas temporais contra baselines ingênuos.</li>
+                <li>Análise de erro por segmento e previsão quantílica para dimensionar estoque.</li>
+                <li>Resumo executivo para o stakeholder.</li>
+              </ol>
+              <p class="result"><strong>Resultado:</strong> WAPE caiu de 31,6% para 20,3%, e o custo simulado de estoque caiu de R$ 114 mil para R$ 47 mil em 28 dias.</p>
+              <ul class="chips chips-sm"><li>Python</li><li>Pandas</li><li>LightGBM</li><li>WAPE / Bias</li><li>Quantile regression</li></ul>
+            </div>
+          </article>
+
+          <article class="card reveal" data-cat="ml">
+            <figure class="card-fig"><img src="assets/img/churn.png" alt="Curva de calibração do modelo de churn no conjunto de teste" loading="lazy"></figure>
+            <div class="card-body">
+              <p class="card-kicker">Classificação e otimização de lucro</p>
+              <h3>Churn com otimização de lucro</h3>
+              <p>Quais clientes o time de retenção deve contatar, com capacidade para só 15% da base, para maximizar o lucro da campanha.</p>
+              <p class="result"><strong>+43% de lucro</strong> da campanha contra a regra atual, com a mesma capacidade.</p>
+              <ul class="chips chips-sm"><li>SQL</li><li>Optuna</li><li>Calibração</li><li>MLflow</li></ul>
+              <button class="more" data-open>Ver estudo de caso</button>
+            </div>
+            <div class="card-detail" hidden>
+              <h3>Churn com otimização de lucro</h3>
+              <p><strong>Pergunta de negócio:</strong> quais clientes contatar este mês, com capacidade para 15% da base, para maximizar o lucro da campanha de retenção?</p>
+              <p><strong>Dados:</strong> mesmas colunas do Telco Customer Churn (IBM), incluindo as armadilhas reais do dataset, como <code>TotalCharges</code> em texto com brancos.</p>
+              <ol>
+                <li>Limpeza e EDA em SQL com DuckDB.</li>
+                <li>Pipeline de features e tuning de hiperparâmetros com Optuna.</li>
+                <li>Calibração das probabilidades e avaliação no teste.</li>
+                <li>Da probabilidade à política de ação: limiar escolhido pelo lucro, não pela acurácia.</li>
+                <li>Lift, explicabilidade e registro do modelo no MLflow.</li>
+              </ol>
+              <p class="result"><strong>Resultado:</strong> +43% de lucro contra a regra atual de contato, sem aumentar a equipe.</p>
+              <ul class="chips chips-sm"><li>Python</li><li>DuckDB</li><li>scikit-learn</li><li>Optuna</li><li>MLflow</li></ul>
+            </div>
+          </article>
+
+          <article class="card reveal" data-cat="causal">
+            <figure class="card-fig"><img src="assets/img/causal.png" alt="Event study: diferença de gasto entre membros e não membros por mês" loading="lazy"></figure>
+            <div class="card-body">
+              <p class="card-kicker">Inferência causal</p>
+              <h3>O programa de fidelidade se paga?</h3>
+              <p>Avaliação de um programa com adesão voluntária, separando o efeito real do viés de seleção.</p>
+              <p class="result">DiD, PSM e AIPW convergem em <strong>~R$ 50/mês</strong> de efeito. Causal Forest mostra <strong>para quem</strong> o programa dá lucro.</p>
+              <ul class="chips chips-sm"><li>DiD</li><li>PSM</li><li>AIPW</li><li>Causal Forest</li></ul>
+              <button class="more" data-open>Ver estudo de caso</button>
+            </div>
+            <div class="card-detail" hidden>
+              <h3>O programa de fidelidade realmente aumenta o gasto?</h3>
+              <p><strong>Pergunta de negócio:</strong> o programa custa R$ 15 por membro por mês. Ele se paga? Devemos continuar, expandir ou focar em algum público?</p>
+              <p><strong>O problema:</strong> a adesão é voluntária e quem já gastava mais adere mais. Comparar membros e não membros mistura efeito do programa com viés de seleção. A comparação ingênua erra por até 4 vezes.</p>
+              <ol>
+                <li>Difference-in-Differences com event study (gráfico ao lado).</li>
+                <li>Propensity Score Matching e AIPW com cross-fitting.</li>
+                <li>Teste placebo para validar o desenho.</li>
+                <li>Causal Forest para efeitos heterogêneos.</li>
+                <li>Conta econômica e recomendação para a diretoria.</li>
+              </ol>
+              <p class="result"><strong>Resultado:</strong> efeito de ~R$ 50/mês, confirmado por três métodos, e uma política focada nos perfis com lucro positivo.</p>
+              <ul class="chips chips-sm"><li>Python</li><li>Statsmodels</li><li>LightGBM</li><li>Inferência causal</li></ul>
+            </div>
+          </article>
+
+          <article class="card reveal" data-cat="eng">
+            <figure class="card-fig card-fig-svg" aria-label="Diagrama da arquitetura medalhão: bronze, silver e gold">
+              <svg viewBox="0 0 360 150" role="img">
+                <title>Arquitetura medalhão</title>
+                <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6475"/></marker></defs>
+                <rect x="8" y="50" width="70" height="50" rx="8" fill="#eef0f4" stroke="#c9ced8"/><text x="43" y="80" text-anchor="middle" font-size="12" fill="#14213d">CSVs</text>
+                <rect x="100" y="50" width="70" height="50" rx="8" fill="#f3e3d3" stroke="#c98b55"/><text x="135" y="80" text-anchor="middle" font-size="12" fill="#14213d">Bronze</text>
+                <rect x="192" y="50" width="70" height="50" rx="8" fill="#e8ebef" stroke="#9aa3b2"/><text x="227" y="80" text-anchor="middle" font-size="12" fill="#14213d">Silver</text>
+                <rect x="284" y="50" width="70" height="50" rx="8" fill="#f6ecc8" stroke="#c9a227"/><text x="319" y="80" text-anchor="middle" font-size="12" fill="#14213d">Gold</text>
+                <path d="M78 75H98M170 75H190M262 75H282" stroke="#5b6475" stroke-width="1.5" marker-end="url(#ar)"/>
+                <text x="135" y="122" text-anchor="middle" font-size="10" fill="#5b6475">cópia fiel</text>
+                <text x="227" y="122" text-anchor="middle" font-size="10" fill="#5b6475">limpo e testado</text>
+                <text x="319" y="122" text-anchor="middle" font-size="10" fill="#5b6475">star schema</text>
+              </svg>
+            </figure>
+            <div class="card-body">
+              <p class="card-kicker">Engenharia de dados</p>
+              <h3>Pipeline analítico de e-commerce</h3>
+              <p>Dos CSVs brutos a um modelo dimensional pronto para BI, sobre a estrutura do dataset público da Olist.</p>
+              <p class="result">Arquitetura <strong>medalhão</strong>, <strong>star schema</strong>, testes de qualidade e carga incremental <strong>idempotente</strong>.</p>
+              <ul class="chips chips-sm"><li>DuckDB</li><li>SQL</li><li>Parquet</li><li>Data quality</li></ul>
+              <button class="more" data-open>Ver estudo de caso</button>
+            </div>
+            <div class="card-detail" hidden>
+              <h3>Pipeline analítico de e-commerce</h3>
+              <p><strong>Objetivo:</strong> um pipeline reprodutível, idempotente e testado que transforma CSVs brutos num modelo dimensional pronto para BI e ciência de dados.</p>
+              <p><strong>Dados:</strong> mesmas colunas das tabelas principais do Brazilian E-Commerce Public Dataset (Olist), com problemas reais injetados: cidades com grafias diferentes, categorias nulas, duplicatas.</p>
+              <ol>
+                <li>Bronze: ingestão fiel e rastreável, com metadados de carga.</li>
+                <li>Silver: tipagem, limpeza, deduplicação e integridade referencial.</li>
+                <li>Testes de qualidade de dados antes de publicar.</li>
+                <li>Gold: fatos e dimensões (star schema) e métricas de negócio.</li>
+                <li>Carga incremental com upsert idempotente e exportação em Parquet particionado.</li>
+              </ol>
+              <ul class="chips chips-sm"><li>Python</li><li>DuckDB</li><li>SQL</li><li>Modelagem dimensional</li><li>Parquet</li></ul>
+            </div>
+          </article>
+
+          <article class="card reveal" data-cat="eng">
+            <div class="card-fig card-fig-badge"><span>Databricks</span><small>API SGS · Banco Central</small></div>
+            <div class="card-body">
+              <p class="card-kicker">Lakehouse em produção</p>
+              <h3>Lakehouse de séries do Banco Central</h3>
+              <p>O dólar e os juros estão acompanhando a inflação? Dados da API pública do Banco Central até a camada Gold no Databricks.</p>
+              <p class="result">Unity Catalog, <strong>MERGE idempotente</strong>, rejeitados rastreáveis, auditoria e Job em <strong>Databricks Asset Bundle</strong>.</p>
+              <ul class="chips chips-sm"><li>Databricks</li><li>PySpark</li><li>SQL</li><li>DAB</li></ul>
+              <a class="more" href="https://github.com/ivanostorari/projeto_pleno_01" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="card reveal" data-cat="eng">
+            <div class="card-fig card-fig-badge card-fig-badge-alt"><span>1.259</span><small>respostas analisadas</small></div>
+            <div class="card-body">
+              <p class="card-kicker">Pipeline + painel</p>
+              <h3>Saúde mental na tecnologia</h3>
+              <p>Pipeline em Python e DuckDB sobre a pesquisa OSMI 2014: três camadas, dez indicadores em SQL e painel em Streamlit.</p>
+              <p class="result">Testes automatizados com <strong>CI no GitHub Actions</strong> e cada decisão documentada.</p>
+              <ul class="chips chips-sm"><li>Python</li><li>DuckDB</li><li>Streamlit</li><li>CI</li></ul>
+              <a class="more" href="https://github.com/ivanostorari/projeto_final_junior" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="highlights reveal">
+          <h3>O que esses projetos provam</h3>
+          <ul>
+            <li><strong>Data leakage na prática:</strong> com 5.000 variáveis de puro ruído, selecionar features fora do pipeline dá AUC 0,86 (ilusão); dentro do pipeline, 0,52 (realidade).</li>
+            <li><strong>Validação que imita produção:</strong> KFold comum dá AUC 0,97 com vários registros por cliente; GroupKFold revela 0,52.</li>
+            <li><strong>MLOps de ponta a ponta:</strong> registro de modelo no MLflow, PSI/KS para drift e simulação de políticas de retreino.</li>
+          </ul>
+          <figure class="wide-fig"><img src="assets/img/mlops.png" alt="AUC mensal comparando políticas de retreino: nunca retreinar, mensal e por gatilho" loading="lazy"><figcaption>Simulação de políticas de retreino sob concept drift.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJETOS DE DESENVOLVIMENTO ============ -->
+    <section class="block block-dev" id="dev" aria-labelledby="dev-t">
+      <div class="wrap">
+        <header class="block-head reveal">
+          <span class="tag tag-dev">Desenvolvimento de Software</span>
+          <h2 id="dev-t">Projetos de Desenvolvimento</h2>
+          <p>Back-end em C#/.NET e Python, APIs, testes automatizados e front-end.</p>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filtrar projetos de desenvolvimento" data-filter-group="dev">
+          <button class="filter is-on" data-filter="all">Todos</button>
+          <button class="filter" data-filter="csharp">C# / .NET</button>
+          <button class="filter" data-filter="python">Python</button>
+          <button class="filter" data-filter="web">Web</button>
+        </div>
+
+        <div class="grid grid-dev" data-grid="dev">
+          <article class="card card-dev reveal" data-cat="csharp">
+            <div class="card-body">
+              <p class="card-kicker">C# · ASP.NET Core</p>
+              <h3>Web API CRUD</h3>
+              <p>API REST com operações de cadastro, leitura, atualização e exclusão, seguindo o padrão de camadas do ASP.NET Core.</p>
+              <ul class="chips chips-sm"><li>C#</li><li>ASP.NET Core</li><li>Web API</li></ul>
+              <a class="more" href="https://github.com/ivanostorari/Exo.WebApi.CRUD" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="card card-dev reveal" data-cat="csharp web">
+            <div class="card-body">
+              <p class="card-kicker">C# · ASP.NET Core MVC</p>
+              <h3>Site com ASP.NET Core MVC</h3>
+              <p>Aplicação web construída do zero no padrão MVC, com controllers, views e modelos.</p>
+              <ul class="chips chips-sm"><li>C#</li><li>ASP.NET MVC</li><li>Razor</li></ul>
+              <a class="more" href="https://github.com/ivanostorari/FORMACAO_de_ASP_.NET_CORE_MVC_CRIANDO_um_SITE_do_ZERO" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="card card-dev reveal" data-cat="csharp">
+            <div class="card-body">
+              <p class="card-kicker">C# · Testes</p>
+              <h3>Testes unitários com xUnit e MSTest</h3>
+              <p>A mesma regra de negócio (cálculo de IMC) coberta por testes nos dois frameworks, para comparar abordagens.</p>
+              <ul class="chips chips-sm"><li>C#</li><li>xUnit</li><li>MSTest</li></ul>
+              <a class="more" href="https://github.com/ivanostorari/Atividade_imc_xunit" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="card card-dev reveal" data-cat="csharp">
+            <div class="card-body">
+              <p class="card-kicker">C# · Orientação a objetos</p>
+              <h3>Jogo de xadrez em console</h3>
+              <p>Regras completas do xadrez modeladas com orientação a objetos: tabuleiro, peças, movimentos e xeque.</p>
+              <ul class="chips chips-sm"><li>C#</li><li>POO</li><li>.NET</li></ul>
+              <a class="more" href="https://github.com/ivanostorari/Projeto_xadrez_final" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="card card-dev reveal" data-cat="csharp web">
+            <div class="card-body">
+              <p class="card-kicker">C# · Deploy</p>
+              <h3>Implantação de aplicação Web MVC</h3>
+              <p>Aplicação ASP.NET MVC preparada e publicada, do projeto à implantação.</p>
+              <ul class="chips chips-sm"><li>C#</li><li>MVC</li><li>Deploy</li></ul>
+              <a class="more" href="https://github.com/ivanostorari/Implanta-ao-Web-MVC" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="card card-dev reveal" data-cat="python">
+            <div class="card-body">
+              <p class="card-kicker">Python · FastAPI</p>
+              <h3>API bancária assíncrona</h3>
+              <p>API de depósitos, saques e extrato com FastAPI assíncrono e autenticação.</p>
+              <ul class="chips chips-sm"><li>Python</li><li>FastAPI</li><li>Async</li></ul>
+              <a class="more" href="https://github.com/ivanostorari/Desafio_API_Bancaria_Assincrona_com_FastAPI" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="card card-dev reveal" data-cat="python">
+            <div class="card-body">
+              <p class="card-kicker">Python</p>
+              <h3>Sistema bancário</h3>
+              <p>Sistema de conta com depósito, saque, extrato e cadastro de usuários, evoluído para orientação a objetos.</p>
+              <ul class="chips chips-sm"><li>Python</li><li>POO</li></ul>
+              <a class="more" href="https://github.com/ivanostorari/Desafio_Sistema_Bancario_Python" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="card card-dev reveal" data-cat="web">
+            <div class="card-body">
+              <p class="card-kicker">TypeScript</p>
+              <h3>Calculadora EcoTrip</h3>
+              <p>Calculadora de emissão de CO₂ por meio de transporte em uma viagem, com interface web.</p>
+              <ul class="chips chips-sm"><li>TypeScript</li><li>HTML</li><li>CSS</li></ul>
+              <a class="more" href="https://github.com/ivanostorari/Calculadora_EcoTrip" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+            </div>
+          </article>
+        </div>
+        <p class="see-all reveal"><a href="https://github.com/ivanostorari?tab=repositories" target="_blank" rel="noopener">Ver todos os repositórios no GitHub ↗</a></p>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIÊNCIA ============ -->
+    <section class="wrap section" id="experiencia" aria-labelledby="exp-t">
+      <header class="block-head reveal">
+        <span class="tag">Trajetória</span>
+        <h2 id="exp-t">Experiência</h2>
+      </header>
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="tl-when">mar/2026<br>atual</span>
+          <div>
+            <h3>Professor / Instrutor de Ciência de Dados</h3>
+            <p class="tl-where">Gradual Tecnologia</p>
+            <p>Professor de Ciência de Dados no ensino médio técnico, do primeiro ao último ano do curso.</p>
+            <ul class="chips chips-sm"><li>Python</li><li>Banco de Dados</li><li>BI</li><li>Spark</li><li>Git / GitHub</li><li>Excel</li></ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="tl-when">fev/2026<br>abr/2026</span>
+          <div>
+            <h3>Supervisor Técnico</h3>
+            <p class="tl-where">Secretaria de Estado de Educação de MS (SED/MS)</p>
+            <p>Professor de Ciência de Dados no ensino médio técnico da rede estadual.</p>
+            <ul class="chips chips-sm"><li>Python</li><li>Banco de Dados</li><li>BI</li><li>Spark</li><li>Git / GitHub</li></ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="tl-when">abr/2024<br>jul/2025</span>
+          <div>
+            <h3>Desenvolvedor (Estágio)</h3>
+            <p class="tl-where">Agetec · Agência Municipal de Tecnologia da Informação e Inovação</p>
+            <p>Programação, desenvolvimento e manutenção dos sistemas da agência, do back-end em C#/.NET ao front-end em Angular, com banco PostgreSQL.</p>
+            <ul class="chips chips-sm"><li>C#</li><li>.NET</li><li>Angular</li><li>JavaScript</li><li>SQL</li><li>PostgreSQL</li><li>Bootstrap</li></ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="tl-when">2005<br>2019</span>
+          <div>
+            <h3>Agente de Ações Sociais · Suporte de TI</h3>
+            <p class="tl-where">Governo do Estado de MS · SEAD / Escola do Suas</p>
+            <p>Responsável pela sala de tecnologia: manutenção de computadores, rede lógica e Wi-Fi, suporte a usuários e aos cursos da instituição.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="tl-when">2007<br>2008</span>
+          <div>
+            <h3>Técnico em Informática</h3>
+            <p class="tl-where">Athenas Informática</p>
+            <p>Manutenção e reparo de computadores, instalação de software e redes domésticas, atendimento a clientes.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ FORMAÇÃO ============ -->
+    <section class="wrap section" id="formacao" aria-labelledby="form-t">
+      <header class="block-head reveal">
+        <span class="tag">Acadêmico</span>
+        <h2 id="form-t">Formação</h2>
+        <p>Cinco graduações e onze especializações, entre computação, dados, desenvolvimento, segurança e docência.</p>
+      </header>
+      <h3 class="sub-h reveal">Graduações</h3>
+      <div class="edu">
+        <article class="edu-item reveal"><p class="edu-kind">Bacharelado</p><h3>Ciência da Computação</h3><p>Universidade Estácio de Sá</p></article>
+        <article class="edu-item reveal"><p class="edu-kind">Bacharelado · <span class="now">cursando</span></p><h3>Engenharia de Software</h3><p>Universidade Estácio de Sá</p></article>
+        <article class="edu-item reveal"><p class="edu-kind">Tecnólogo</p><h3>Análise e Desenvolvimento de Sistemas</h3><p>Universidade Estácio de Sá</p></article>
+        <article class="edu-item reveal"><p class="edu-kind">Tecnólogo</p><h3>Redes de Computadores</h3><p>Universidade Estácio de Sá</p></article>
+        <article class="edu-item reveal"><p class="edu-kind">Licenciatura</p><h3>Formação Pedagógica em Informática</h3><p>Uniasselvi</p></article>
+      </div>
+      <h3 class="sub-h reveal">Especializações</h3>
+      <div class="spec-groups">
+        <div class="spec reveal">
+          <h4><span class="dot dot-data"></span>Dados e IA</h4>
+          <ul>
+            <li>Engenharia de Dados com Inteligência Artificial <span>Anhanguera · <em class="now">cursando</em></span></li>
+            <li>Big Data e Ciência de Dados <span>Faculdade Alcance · <em class="now">cursando</em></span></li>
           </ul>
         </div>
-        <div class="hero-links">
-          <a class="btn btn-solid" href="#dados">Ver projetos <span aria-hidden="true">↓</span></a>
-          <a class="btn" href="https://www.linkedin.com/in/ivan-wagner-ostorari-filho-11977134/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
-          <a class="btn" href="https://github.com/ivanostorari" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        <div class="spec reveal">
+          <h4><span class="dot dot-dev"></span>Desenvolvimento</h4>
+          <ul>
+            <li>Desenvolvimento de Sistemas com C# <span>UniCV</span></li>
+            <li>Programação Back End <span>UniCV</span></li>
+          </ul>
         </div>
-      </div>
-      <div class="ticker" aria-hidden="true">
-        <div class="ticker-track">
-          <span>Python</span><span>C#</span><span>.NET</span><span>SQL</span><span>LightGBM</span><span>DuckDB</span><span>Databricks</span><span>Spark</span><span>MLflow</span><span>ASP.NET Core</span><span>Angular</span><span>PostgreSQL</span><span>FastAPI</span><span>Inferência causal</span>
-          <span>Python</span><span>C#</span><span>.NET</span><span>SQL</span><span>LightGBM</span><span>DuckDB</span><span>Databricks</span><span>Spark</span><span>MLflow</span><span>ASP.NET Core</span><span>Angular</span><span>PostgreSQL</span><span>FastAPI</span><span>Inferência causal</span>
+        <div class="spec reveal">
+          <h4><span class="dot dot-edu"></span>Docência e Gestão</h4>
+          <ul>
+            <li>Docência no Ensino Superior <span>UniCV</span></li>
+            <li>EaD na Educação Profissional e Tecnológica <span>IFMS · <em class="now">cursando</em></span></li>
+            <li>Gestão em Tecnologia da Informação <span>Faculdade Unyleya</span></li>
+            <li>Gestão de Projetos de TI <span>Faculdade Alcance</span></li>
+          </ul>
+        </div>
+        <div class="spec reveal">
+          <h4><span class="dot dot-sec"></span>Segurança</h4>
+          <ul>
+            <li>Segurança de Redes de Computadores <span>Facuminas</span></li>
+            <li>Defesa Cibernética <span>Facuminas</span></li>
+            <li>Cybercrime e Cybersecurity <span>Facuminas</span></li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- ============ 01 DADOS ============ -->
-    <section class="sec sec-data" id="dados" aria-labelledby="dados-t">
-      <div class="shell">
-        <div class="sec-head">
-          <span class="sec-n">01</span>
-          <div>
-            <h2 id="dados-t">Projetos de dados</h2>
-            <p>Pergunta de negócio, validação que imita produção e resultado em reais. Clique num projeto para abrir o estudo de caso.</p>
-          </div>
-          <div class="filters" role="group" aria-label="Filtrar projetos de dados" data-filter-group="dados">
-            <button class="chip is-on" data-filter="all">tudo</button>
-            <button class="chip" data-filter="ml">machine learning</button>
-            <button class="chip" data-filter="causal">causal</button>
-            <button class="chip" data-filter="eng">engenharia</button>
-          </div>
+    <!-- ============ CURSOS ============ -->
+    <section class="wrap section" id="cursos" aria-labelledby="cursos-t">
+      <header class="block-head reveal">
+        <span class="tag">Aprendizado contínuo</span>
+        <h2 id="cursos-t">Cursos, Certificados e Bootcamps</h2>
+      </header>
+      <div class="courses">
+        <div class="course-col reveal">
+          <h3><span class="dot dot-data"></span>Dados e IA</h3>
+          <ul>
+            <li>Microsoft Certification Challenge: DP-100 (Azure Data Scientist)</li>
+            <li>Microsoft Certification Challenge: AI-102 (Azure AI Engineer)</li>
+            <li>Microsoft Azure AI Fundamentals (AI-900)</li>
+            <li>Microsoft AI for Tech: Azure Databricks</li>
+            <li>TOTVS: Fundamentos de Engenharia de Dados e Machine Learning</li>
+            <li>Suzano: Análise de Dados com Power BI</li>
+            <li>Imersão Engenharia de Dados: aviação brasileira com dados da ANAC</li>
+            <li>Extensão Universitária em Banco de Dados</li>
+            <li>Gerência, Organização e Recuperação das Informações</li>
+          </ul>
         </div>
-
-        <ol class="rows" data-list="dados">
-          <li class="row" data-cat="ml" data-img="assets/img/demanda.png">
-            <button class="row-head" aria-expanded="false">
-              <span class="row-i">01</span>
-              <span class="row-t">Previsão de demanda no varejo</span>
-              <span class="row-k"><b>−36%</b> erro de previsão</span>
-              <span class="row-s">LightGBM · backtesting</span>
-              <span class="row-x" aria-hidden="true"></span>
-            </button>
-            <div class="row-body">
-              <div class="row-body-in">
-                <div class="case">
-                  <p><strong>A pergunta:</strong> quantas unidades cada loja vai vender nos próximos 28 dias, para o time de abastecimento fazer os pedidos? Faltar produto custa margem e cliente; sobrar custa capital parado.</p>
-                  <p><strong>O que eu fiz:</strong> painel loja × produto × dia no formato do M5 (Walmart), features de defasagem sem leakage, backtesting em janelas temporais contra baselines ingênuos, análise de erro por segmento e previsão quantílica para dimensionar estoque.</p>
-                  <dl class="nums">
-                    <div><dt>WAPE</dt><dd>31,6% → 20,3%</dd></div>
-                    <div><dt>Custo de estoque (28 dias)</dt><dd>R$ 114 mil → R$ 47 mil</dd></div>
-                  </dl>
-                </div>
-                <figure class="shot"><img src="assets/img/demanda.png" alt="Vendas com média móvel, média por dia da semana e efeito da promoção" loading="lazy"></figure>
-              </div>
-            </div>
-          </li>
-
-          <li class="row" data-cat="ml" data-img="assets/img/churn.png">
-            <button class="row-head" aria-expanded="false">
-              <span class="row-i">02</span>
-              <span class="row-t">Churn com otimização de lucro</span>
-              <span class="row-k"><b>+43%</b> lucro da campanha</span>
-              <span class="row-s">SQL · Optuna · MLflow</span>
-              <span class="row-x" aria-hidden="true"></span>
-            </button>
-            <div class="row-body">
-              <div class="row-body-in">
-                <div class="case">
-                  <p><strong>A pergunta:</strong> o time de retenção só consegue ligar para 15% da base. Quem entra na lista para a campanha dar mais lucro?</p>
-                  <p><strong>O que eu fiz:</strong> dados no formato do Telco Customer Churn (com as armadilhas reais, como <code>TotalCharges</code> em texto), EDA em SQL no DuckDB, tuning com Optuna, calibração das probabilidades e limiar escolhido pelo lucro, não pela acurácia. Modelo registrado no MLflow.</p>
-                  <dl class="nums">
-                    <div><dt>Lucro vs. regra atual</dt><dd>+43%</dd></div>
-                    <div><dt>Capacidade da equipe</dt><dd>a mesma</dd></div>
-                  </dl>
-                </div>
-                <figure class="shot"><img src="assets/img/churn.png" alt="Curva de calibração do modelo de churn" loading="lazy"></figure>
-              </div>
-            </div>
-          </li>
-
-          <li class="row" data-cat="causal" data-img="assets/img/causal.png">
-            <button class="row-head" aria-expanded="false">
-              <span class="row-i">03</span>
-              <span class="row-t">O programa de fidelidade se paga?</span>
-              <span class="row-k"><b>R$ 50</b>/mês de efeito real</span>
-              <span class="row-s">DiD · PSM · Causal Forest</span>
-              <span class="row-x" aria-hidden="true"></span>
-            </button>
-            <div class="row-body">
-              <div class="row-body-in">
-                <div class="case">
-                  <p><strong>A pergunta:</strong> o programa custa R$ 15 por membro por mês. Continuar, expandir ou focar num público? A adesão é voluntária e quem já gastava mais adere mais, então comparar membros e não membros engana (erra por até 4 vezes).</p>
-                  <p><strong>O que eu fiz:</strong> Difference-in-Differences com event study, PSM, AIPW com cross-fitting e teste placebo. Depois, Causal Forest para descobrir para quem o programa dá lucro.</p>
-                  <dl class="nums">
-                    <div><dt>Efeito estimado</dt><dd>≈ R$ 50/mês</dd></div>
-                    <div><dt>Métodos que concordam</dt><dd>3 de 3</dd></div>
-                  </dl>
-                </div>
-                <figure class="shot"><img src="assets/img/causal.png" alt="Event study: membros vs não membros por mês" loading="lazy"></figure>
-              </div>
-            </div>
-          </li>
-
-          <li class="row" data-cat="eng">
-            <button class="row-head" aria-expanded="false">
-              <span class="row-i">04</span>
-              <span class="row-t">Pipeline analítico de e-commerce</span>
-              <span class="row-k"><b>bronze → gold</b> idempotente</span>
-              <span class="row-s">DuckDB · SQL · Parquet</span>
-              <span class="row-x" aria-hidden="true"></span>
-            </button>
-            <div class="row-body">
-              <div class="row-body-in">
-                <div class="case">
-                  <p><strong>O objetivo:</strong> CSVs brutos no formato da Olist (com cidade escrita de três jeitos, categoria nula e duplicatas) virando um modelo dimensional pronto para BI.</p>
-                  <p><strong>O que eu fiz:</strong> arquitetura medalhão, testes de qualidade antes de publicar, star schema na gold, carga incremental com upsert idempotente e exportação em Parquet particionado.</p>
-                </div>
-                <figure class="shot shot-svg" aria-label="Diagrama bronze, silver, gold">
-                  <svg viewBox="0 0 360 120" role="img"><title>Arquitetura medalhão</title>
-                    <g font-family="Inter, sans-serif" font-size="11">
-                      <rect x="4" y="34" width="72" height="44" rx="6" fill="none" stroke="#c4b8a3"/><text x="40" y="60" text-anchor="middle" fill="#4a5961">csv</text>
-                      <rect x="98" y="34" width="72" height="44" rx="6" fill="#f3dfcb" stroke="#b9773f"/><text x="134" y="60" text-anchor="middle" fill="#6b3c16">bronze</text>
-                      <rect x="192" y="34" width="72" height="44" rx="6" fill="#e6e8ea" stroke="#8d969c"/><text x="228" y="60" text-anchor="middle" fill="#2c363b">silver</text>
-                      <rect x="286" y="34" width="70" height="44" rx="6" fill="#f6e8b8" stroke="#c49a1c"/><text x="321" y="60" text-anchor="middle" fill="#5c4608">gold</text>
-                      <path d="M78 56h18M172 56h18M266 56h18" stroke="#0f5c6b" stroke-width="1.5"/>
-                      <text x="134" y="100" text-anchor="middle" fill="#7e8a8f" font-size="9">cópia fiel</text>
-                      <text x="228" y="100" text-anchor="middle" fill="#7e8a8f" font-size="9">limpo + testado</text>
-                      <text x="321" y="100" text-anchor="middle" fill="#7e8a8f" font-size="9">star schema</text>
-                    </g>
-                  </svg>
-                </figure>
-              </div>
-            </div>
-          </li>
-
-          <li class="row" data-cat="eng">
-            <button class="row-head" aria-expanded="false">
-              <span class="row-i">05</span>
-              <span class="row-t">Lakehouse do Banco Central</span>
-              <span class="row-k"><b>Selic × IPCA</b> no Databricks</span>
-              <span class="row-s">Databricks · Spark · DAB</span>
-              <span class="row-x" aria-hidden="true"></span>
-            </button>
-            <div class="row-body">
-              <div class="row-body-in">
-                <div class="case">
-                  <p><strong>A pergunta:</strong> o dólar e os juros estão acompanhando a inflação? Dados da API pública SGS do Banco Central até a camada gold.</p>
-                  <p><strong>O que eu fiz:</strong> Unity Catalog, medalhão, rejeitados rastreáveis, <code>MERGE</code> idempotente, auditoria de cada execução e o Job descrito em YAML (Databricks Asset Bundle).</p>
-                  <p><strong>A resposta:</strong> a Selic perdeu da inflação só em 2021 (juro real de −5,04%); de 2022 em diante ganhou todo ano.</p>
-                  <a class="ext" href="https://github.com/ivanostorari/projeto_pleno_01" target="_blank" rel="noopener">código no GitHub ↗</a>
-                </div>
-              </div>
-            </div>
-          </li>
-
-          <li class="row" data-cat="eng">
-            <button class="row-head" aria-expanded="false">
-              <span class="row-i">06</span>
-              <span class="row-t">Saúde mental na tecnologia</span>
-              <span class="row-k"><b>1.259</b> respostas, 10 indicadores</span>
-              <span class="row-s">DuckDB · Streamlit · CI</span>
-              <span class="row-x" aria-hidden="true"></span>
-            </button>
-            <div class="row-body">
-              <div class="row-body-in">
-                <div class="case">
-                  <p><strong>O projeto:</strong> pipeline em Python e DuckDB sobre a pesquisa OSMI 2014, em três camadas, com dez indicadores calculados em SQL e um painel em Streamlit.</p>
-                  <p>Testes com dados inventados rodando no GitHub Actions, e cada decisão explicada no README, inclusive o que o dado não permite concluir.</p>
-                  <a class="ext" href="https://github.com/ivanostorari/projeto_final_junior" target="_blank" rel="noopener">código no GitHub ↗</a>
-                </div>
-              </div>
-            </div>
-          </li>
-        </ol>
-
-        <aside class="note">
-          <p class="note-t">Duas coisas que gosto de mostrar em entrevista</p>
-          <div class="note-grid">
-            <p><span class="big">0,86 → 0,52</span>AUC de um modelo treinado em 5.000 colunas de puro ruído: com seleção de features fora do pipeline parece ótimo; dentro do pipeline, é cara ou coroa.</p>
-            <p><span class="big">0,97 → 0,52</span>O mesmo efeito com KFold comum quando um cliente aparece várias vezes. GroupKFold mostra a verdade.</p>
-          </div>
-        </aside>
-      </div>
-      <img class="peek" alt="" aria-hidden="true">
-    </section>
-
-    <!-- ============ 02 SOFTWARE ============ -->
-    <section class="sec sec-dev" id="software" aria-labelledby="dev-t">
-      <div class="shell">
-        <div class="sec-head">
-          <span class="sec-n">02</span>
-          <div>
-            <h2 id="dev-t">Projetos de software</h2>
-            <p>Back-end em C#/.NET e Python, APIs, testes e um pouco de front. No trabalho, fiz sistemas em C#, .NET e Angular com PostgreSQL na Agetec.</p>
-          </div>
-          <div class="filters" role="group" aria-label="Filtrar projetos de software" data-filter-group="dev">
-            <button class="chip is-on" data-filter="all">tudo</button>
-            <button class="chip" data-filter="csharp">c# / .net</button>
-            <button class="chip" data-filter="python">python</button>
-            <button class="chip" data-filter="web">web</button>
-          </div>
+        <div class="course-col reveal">
+          <h3><span class="dot dot-dev"></span>Desenvolvimento e Cloud</h3>
+          <ul>
+            <li>Programador Back End C# (Senai)</li>
+            <li>Programador Back End Python</li>
+            <li>Formação .NET Developer (DIO) · Randstad e Pottencial .NET</li>
+            <li>Formação C# (Rocketseat) · C# Completo (Nelio Alves)</li>
+            <li>Microsoft Certification Challenge: AZ-204 (Azure Developer)</li>
+            <li>Microsoft Azure Fundamentals (AZ-900)</li>
+            <li>Programação de Sistemas de Informação · Programação para Internet</li>
+            <li>HTML, CSS e JavaScript · Lógica de Programação</li>
+            <li>Angular, TypeScript e Full Stack (XP Inc., Unimed BH)</li>
+          </ul>
         </div>
-
-        <div class="tiles" data-list="dev">
-          <a class="tile tile-wide" data-cat="csharp" href="https://github.com/ivanostorari/Exo.WebApi.CRUD" target="_blank" rel="noopener">
-            <span class="tile-lang">C# · ASP.NET Core</span>
-            <h3>Web API CRUD</h3>
-            <p>API REST com cadastro, leitura, atualização e exclusão, separada em camadas.</p>
-            <span class="tile-go">abrir ↗</span>
-          </a>
-          <a class="tile" data-cat="csharp web" href="https://github.com/ivanostorari/FORMACAO_de_ASP_.NET_CORE_MVC_CRIANDO_um_SITE_do_ZERO" target="_blank" rel="noopener">
-            <span class="tile-lang">C# · MVC · Razor</span>
-            <h3>Site em ASP.NET Core MVC</h3>
-            <p>Do zero: controllers, views e modelos.</p>
-            <span class="tile-go">abrir ↗</span>
-          </a>
-          <a class="tile" data-cat="csharp" href="https://github.com/ivanostorari/Atividade_imc_xunit" target="_blank" rel="noopener">
-            <span class="tile-lang">C# · xUnit · MSTest</span>
-            <h3>A mesma regra, dois frameworks de teste</h3>
-            <p>Cálculo de IMC coberto em xUnit e em MSTest, lado a lado.</p>
-            <span class="tile-go">abrir ↗</span>
-          </a>
-          <a class="tile" data-cat="csharp" href="https://github.com/ivanostorari/Projeto_xadrez_final" target="_blank" rel="noopener">
-            <span class="tile-lang">C# · POO</span>
-            <h3>Xadrez no console</h3>
-            <p>Tabuleiro, peças, movimentos e xeque modelados com orientação a objetos.</p>
-            <span class="tile-go">abrir ↗</span>
-          </a>
-          <a class="tile" data-cat="csharp web" href="https://github.com/ivanostorari/Implanta-ao-Web-MVC" target="_blank" rel="noopener">
-            <span class="tile-lang">C# · Deploy</span>
-            <h3>Implantação Web MVC</h3>
-            <p>Aplicação ASP.NET MVC do projeto à publicação.</p>
-            <span class="tile-go">abrir ↗</span>
-          </a>
-          <a class="tile tile-wide" data-cat="python" href="https://github.com/ivanostorari/Desafio_API_Bancaria_Assincrona_com_FastAPI" target="_blank" rel="noopener">
-            <span class="tile-lang">Python · FastAPI · async</span>
-            <h3>API bancária assíncrona</h3>
-            <p>Depósitos, saques e extrato com FastAPI assíncrono e autenticação.</p>
-            <span class="tile-go">abrir ↗</span>
-          </a>
-          <a class="tile" data-cat="python" href="https://github.com/ivanostorari/Desafio_Sistema_Bancario_Python" target="_blank" rel="noopener">
-            <span class="tile-lang">Python · POO</span>
-            <h3>Sistema bancário</h3>
-            <p>Conta, depósito, saque e extrato, depois refeito com orientação a objetos.</p>
-            <span class="tile-go">abrir ↗</span>
-          </a>
-          <a class="tile" data-cat="web" href="https://github.com/ivanostorari/Calculadora_EcoTrip" target="_blank" rel="noopener">
-            <span class="tile-lang">TypeScript</span>
-            <h3>Calculadora EcoTrip</h3>
-            <p>Emissão de CO₂ de uma viagem por meio de transporte.</p>
-            <span class="tile-go">abrir ↗</span>
-          </a>
-        </div>
-        <a class="more-link" href="https://github.com/ivanostorari?tab=repositories" target="_blank" rel="noopener">todos os repositórios ↗</a>
-      </div>
-    </section>
-
-    <!-- ============ 03 TRAJETÓRIA ============ -->
-    <section class="sec" id="trajetoria" aria-labelledby="traj-t">
-      <div class="shell">
-        <div class="sec-head">
-          <span class="sec-n">03</span>
-          <div><h2 id="traj-t">Trajetória</h2></div>
-        </div>
-        <ol class="jobs">
-          <li>
-            <span class="when">2026 — hoje</span>
-            <div>
-              <h3>Professor de Ciência de Dados <em>Gradual Tecnologia</em></h3>
-              <p>Ensino Ciência de Dados no ensino médio técnico, do primeiro ao último ano: Python, banco de dados, BI, Spark, Git e GitHub.</p>
-            </div>
-          </li>
-          <li>
-            <span class="when">2026</span>
-            <div>
-              <h3>Supervisor Técnico <em>SED/MS · Secretaria de Educação</em></h3>
-              <p>Professor de Ciência de Dados no ensino médio técnico da rede estadual.</p>
-            </div>
-          </li>
-          <li>
-            <span class="when">2024 — 2025</span>
-            <div>
-              <h3>Desenvolvedor (estágio) <em>Agetec · Agência Municipal de TI e Inovação</em></h3>
-              <p>Desenvolvimento e manutenção dos sistemas da agência em C#, .NET, Angular, Bootstrap e PostgreSQL.</p>
-            </div>
-          </li>
-          <li>
-            <span class="when">2005 — 2019</span>
-            <div>
-              <h3>Suporte de TI <em>Governo de MS · SEAD / Escola do Suas</em></h3>
-              <p>Responsável pela sala de tecnologia: máquinas, rede lógica, Wi-Fi e suporte aos cursos e aos usuários.</p>
-            </div>
-          </li>
-          <li>
-            <span class="when">2007 — 2008</span>
-            <div>
-              <h3>Técnico em Informática <em>Athenas Informática</em></h3>
-              <p>Manutenção de computadores, redes domésticas e atendimento a clientes.</p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ============ 04 FORMAÇÃO ============ -->
-    <section class="sec" id="formacao" aria-labelledby="form-t">
-      <div class="shell">
-        <div class="sec-head">
-          <span class="sec-n">04</span>
-          <div>
-            <h2 id="form-t">Formação</h2>
-            <p>Cinco graduações e onze especializações. Sim, eu gosto de estudar.</p>
-          </div>
-        </div>
-
-        <div class="edu">
-          <div class="edu-col">
-            <h3>Graduações</h3>
-            <ul>
-              <li><span>Bacharelado em Ciência da Computação</span><small>Estácio</small></li>
-              <li><span>Bacharelado em Engenharia de Software <mark>cursando</mark></span><small>Estácio</small></li>
-              <li><span>Análise e Desenvolvimento de Sistemas</span><small>Estácio</small></li>
-              <li><span>Redes de Computadores</span><small>Estácio</small></li>
-              <li><span>Licenciatura em Informática</span><small>Uniasselvi</small></li>
-            </ul>
-          </div>
-          <div class="edu-col">
-            <h3>Especializações</h3>
-            <ul>
-              <li><span>Engenharia de Dados com IA <mark>cursando</mark></span><small>Anhanguera</small></li>
-              <li><span>Big Data e Ciência de Dados <mark>cursando</mark></span><small>Faculdade Alcance</small></li>
-              <li><span>Desenvolvimento de Sistemas com C#</span><small>UniCV</small></li>
-              <li><span>Programação Back End</span><small>UniCV</small></li>
-              <li><span>Docência no Ensino Superior</span><small>UniCV</small></li>
-              <li><span>EaD na Educação Profissional e Tecnológica <mark>cursando</mark></span><small>IFMS</small></li>
-              <li><span>Gestão em Tecnologia da Informação</span><small>Unyleya</small></li>
-              <li><span>Gestão de Projetos de TI</span><small>Faculdade Alcance</small></li>
-              <li><span>Segurança de Redes de Computadores</span><small>Facuminas</small></li>
-              <li><span>Defesa Cibernética</span><small>Facuminas</small></li>
-              <li><span>Cybercrime e Cybersecurity</span><small>Facuminas</small></li>
-            </ul>
-          </div>
-        </div>
-
-        <details class="courses">
-          <summary>Cursos, certificados e bootcamps <span aria-hidden="true">+</span></summary>
-          <div class="courses-in">
-            <ul>
-              <li>Microsoft DP-100 · Azure Data Scientist (challenge)</li>
-              <li>Microsoft AI-102 · Azure AI Engineer (challenge)</li>
-              <li>Microsoft AI-900 · Azure AI Fundamentals</li>
-              <li>Microsoft AI for Tech · Azure Databricks</li>
-              <li>TOTVS · Engenharia de Dados e Machine Learning</li>
-              <li>Suzano · Análise de Dados com Power BI</li>
-              <li>Imersão Engenharia de Dados · dados da ANAC</li>
-              <li>Extensão universitária em Banco de Dados</li>
-            </ul>
-            <ul>
-              <li>Senai · Programador Back End C#</li>
-              <li>Programador Back End Python</li>
-              <li>DIO · Formação .NET Developer, Randstad e Pottencial .NET</li>
-              <li>Rocketseat · Formação C#</li>
-              <li>Nelio Alves · C# Completo</li>
-              <li>Microsoft AZ-204 · Azure Developer (challenge)</li>
-              <li>Microsoft AZ-900 · Azure Fundamentals</li>
-              <li>Angular, TypeScript e Full Stack (XP Inc., Unimed BH)</li>
-            </ul>
-          </div>
-        </details>
       </div>
     </section>
 
     <!-- ============ CONTATO ============ -->
     <section class="contact" id="contato" aria-labelledby="contato-t">
-      <div class="shell">
-        <h2 id="contato-t">Tem uma vaga ou<br>um problema com dados?</h2>
-        <div class="contact-links">
-          <a href="https://www.linkedin.com/in/ivan-wagner-ostorari-filho-11977134/" target="_blank" rel="noopener"><span>LinkedIn</span><span aria-hidden="true">↗</span></a>
-          <a href="https://github.com/ivanostorari" target="_blank" rel="noopener"><span>github.com/ivanostorari</span><span aria-hidden="true">↗</span></a>
+      <div class="wrap contact-inner reveal">
+        <h2 id="contato-t">Vamos conversar?</h2>
+        <p>Aberto a oportunidades como cientista de dados, engenheiro de dados ou desenvolvedor C#/Python, e a projetos com clientes.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="https://www.linkedin.com/in/ivan-wagner-ostorari-filho-11977134/" target="_blank" rel="noopener" data-linkedin>Falar no LinkedIn</a>
+          <a class="btn btn-outline-light" href="https://github.com/ivanostorari" target="_blank" rel="noopener">github.com/ivanostorari</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="foot shell">
-    <span>Ivan Wagner Ostorari Filho · <span id="ano">2026</span></span>
-    <span>HTML, CSS e JavaScript puros, sem framework.</span>
+  <footer class="footer wrap">
+    <p>© <span id="ano">2026</span> Ivan Wagner · feito em HTML, CSS e JavaScript puros.</p>
+    <a href="#inicio">Voltar ao topo ↑</a>
   </footer>
 
-  <script src="script.js?v=3"></script>
+  <dialog class="modal" id="modal" aria-labelledby="modal-title">
+    <button class="modal-close" aria-label="Fechar">×</button>
+    <div class="modal-content" id="modal-content"></div>
+  </dialog>
+
+  <script src="script.js"></script>
 </body>
 </html>
