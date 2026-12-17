@@ -272,3 +272,6 @@ code { font-family: Consolas, ui-monospace, monospace; font-size: .88em; backgro
 .spec li:last-child { border-bottom: 0; }
 .spec li span { display: block; font-size: .8rem; color: var(--muted); }
 .timeline .chips { margin-top: 4px; }
+
+.contact-line { font-size: 1.05rem; color: var(--paper) !important; margin-top: 18px; }
+.contact-line a { color: #9fe3d6; font-weight: 600; text-underline-offset: 3px; word-break: break-all; }
